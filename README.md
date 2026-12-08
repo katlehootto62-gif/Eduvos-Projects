@@ -1,2 +1,2 @@
 # Eduvos-Projects
-I have gained hands-on experience using Cisco Packet Tracer to design and configure network infrastructures, working with VLANs, IP addressing, subnetting, routing, switching, and network security. I am continuously developing my practical skills and looking forward to expanding my knowledge in networking, cybersecurity, and cloud security.
+Through my studies, I have gained practical experience using Cisco Packet Tracer to design and configure network infrastructures, including VLANs, IP addressing, subnetting, routing, switching, and network security. I aim to continue developing my technical skills, strengthen my understanding of networking, and expand my knowledge in cybersecurity and cloud security.
